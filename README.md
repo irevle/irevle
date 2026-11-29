@@ -14,7 +14,7 @@ CS student who likes building backend tools and command-line programs. My main l
 |---|---|---|
 | [url-shortener](https://github.com/irevle/url-shortener) | A URL shortener HTTP service backed by SQLite (WIP) | Go |
 | [wc](https://github.com/irevle/wc) | A clone of the Unix `wc` command | Go |
-| [dotfiles](https://github.com/irevle/dotfiles) | My Linux desktop configuration | QML, shell |
+| [dotfiles](https://github.com/irevle/dotfiles) | My Linux desktop configuration | - |
 
 ## 🛠️ Languages & Tools
  
