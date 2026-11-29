@@ -1,4 +1,4 @@
-# Hi 👋, I'm Elv
+# Hi 👋, I'm Elvin
 
 CS student who likes building backend tools and command-line programs. My main language is **Go**: quick to pick up, fast to build with.
 
